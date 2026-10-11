@@ -1,6 +1,6 @@
 function run-claude-in-sandbox
     nono run \
-        --profile personal-claude-code \
+        --profile work-claude-code \
         --allow-cwd \
         -- claude $argv
 end
