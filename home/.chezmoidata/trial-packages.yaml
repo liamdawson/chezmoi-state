@@ -2,11 +2,11 @@ trial_packages:
   current:
     any:
       brew:
-        ast-grep: "fast and polyglot tool for code structural search, lint, rewriting at large scale"
         adr-tools: "adrs but Rust"
+        ast-grep: "fast and polyglot tool for code structural search, lint, rewriting at large scale"
         betterleaks: "Gitleaks successor - detect secrets in git repos/files etc."
         comby: "a tool for searching and changing code structure"
-        cymbal: "fast, language-agnostic code navigator"
+        cymbal: "fast, language-agnostic code navigator - part of chain.sh"
         dasel: "jq/yq replacement?"
         depsguard: "configure package managers to reduce malicious package risks"
         doh: "DNS-over-HTTP cli client"
@@ -21,6 +21,7 @@ trial_packages:
         httptap: "HTTP request visualizer with timing breakdown"
         jqp: "jq TUI playground"
         jsongrep: "fast querying of JSON, YAML, TOML, JSONL, ... using regular path expressions"
+        ketch: "stateless command-line tool for web search, OSS code search, library docs, and scraping - part of chain.sh"
         mk: "wrapper for auto-detecting build and test commands in a repository"
         navi: "CLI cheatsheets"
         nushell: "use for scripting"
