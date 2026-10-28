@@ -25,6 +25,7 @@
     "allow": [
       "~/.cargo/registry",
       "~/.local/share/mise/",
+      "~/.local/share/pnpm/package-manager-store/",
       "~/.local/share/tirith",
       "~/.local/state/mise/",
       "~/.local/state/tirith",
@@ -37,11 +38,12 @@
       "~/.cargo",
       "~/.config/git/",
       "~/.config/iterm2/cc-status",
+      "~/.config/twg/skills/",
       "~/.local/util/",
       "~/.npmrc",
       "~/src/go/"
     ],
-    "write": [],
+    "write": ["~/.npm/_logs"],
     "allow_file": [],
     "read_file": [],
     "write_file": [],
