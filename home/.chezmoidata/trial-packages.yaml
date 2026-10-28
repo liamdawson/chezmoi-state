@@ -40,6 +40,7 @@ trial_packages:
         xan: "CSV magician"
     darwin:
       cask:
+        biscotti: "private meeting transcription"
         bruno: "open source API client"
         lunatask: "personal task management"
         obsidian: "knowledge management"
