@@ -61,10 +61,12 @@ if OS.mac?
   brew "switchaudio-osx"
   brew "terminal-notifier"
 
+  # slow, large downloads that are much smaller and faster through the app's built-in updater
+  cask "affinity", postinstall: "${HOMEBREW_PREFIX}/bin/brew pin --cask affinity"
+
   # apps
   cask "1password-cli"
   cask "1password"
-  cask "affinity"
   cask "anytype"
   cask "dot"
   cask "firefox"

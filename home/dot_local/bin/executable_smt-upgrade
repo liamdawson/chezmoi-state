@@ -6,6 +6,7 @@ set -eo pipefail
 # until topgrade supports step specific "assume yes" flags
 # see https://github.com/topgrade-rs/topgrade/issues/2088
 export HOMEBREW_NO_ASK=1
+export HOMEBREW_NO_UPGRADE_QUIT_CASKS=1
 
 # try to avoid pausing on sudo requests
 sudo -v

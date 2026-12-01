@@ -2,6 +2,8 @@
 
 set -Eeuo pipefail
 
+export HOMEBREW_BUNDLE_NO_UPGRADE=1
+
 # .Brewfile template hash: {{ include "dot_Brewfile.tmpl" | sha256sum }}
 # .chezmoidata/trial-packages.yaml hash: {{ include ".chezmoidata/trial-packages.yaml" | sha256sum }}
 if command -v brew >/dev/null 2>&1; then

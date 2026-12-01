@@ -21,6 +21,7 @@ trial_packages:
         httptap: "HTTP request visualizer with timing breakdown"
         jqp: "jq TUI playground"
         jsongrep: "fast querying of JSON, YAML, TOML, JSONL, ... using regular path expressions"
+        kanzo: "coding agent wrangling via local kanban"
         ketch: "stateless command-line tool for web search, OSS code search, library docs, and scraping - part of chain.sh"
         mk: "wrapper for auto-detecting build and test commands in a repository"
         navi: "CLI cheatsheets"

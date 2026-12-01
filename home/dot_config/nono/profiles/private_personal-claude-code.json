@@ -30,6 +30,7 @@
       "~/.local/state/mise/",
       "~/.local/state/tirith",
       "~/Applications/Claude Code URL Handler.app/Contents/MacOS",
+      "~/kanzo",
       "~/Library/Application Support/ketch/",
       "~/Library/Caches/cymbal/",
       "~/src/go/pkg/mod"
