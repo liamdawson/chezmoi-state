@@ -12,6 +12,7 @@ if ! command -v cargo-binstall >/dev/null 2>&1; then
 fi
 
 packages=(
+  cargo-audit
   cargo-cache
   cargo-outdated
   cargo-update
