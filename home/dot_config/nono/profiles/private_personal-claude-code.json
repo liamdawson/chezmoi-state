@@ -44,9 +44,9 @@
       "~/.npmrc",
       "~/src/go/"
     ],
-    "write": ["~/.npm/_logs"],
+    "write": ["~/.npm/_logs", "~/.npm/_cacache"],
     "allow_file": [],
-    "read_file": [],
+    "read_file": ["~/.config/mise/config.toml", "~/.config/mise/miserc.toml"],
     "write_file": [],
     "unix_socket": [],
     "unix_socket_bind": [],

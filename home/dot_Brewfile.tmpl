@@ -22,6 +22,7 @@ brew "jq"
 brew "jwt-cli"
 brew "mergiraf"
 brew "mise"
+brew "nono"
 brew "ripgrep"
 brew "shellcheck"
 brew "shfmt"
@@ -125,9 +126,7 @@ if work?
   cask "slack"
 end
 
-if enabled? :claude_under_protest
-  brew "nono"
-
+if work?
   cask "claude"
   cask "claude-code"
 end

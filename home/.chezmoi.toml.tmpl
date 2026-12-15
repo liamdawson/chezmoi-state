@@ -28,7 +28,6 @@ mise = true
 mise_corepack = true
 asdf = false
 aws_vault = {{ $work }}
-claude_under_protest = {{ $work }}
 
 [data.docker]
 provider = {{ $dockerProvider | quote }}
@@ -41,8 +40,8 @@ trustedKey = {{ $gpgTrustedKey | quote }}
 command = "vim"
 
 [age]
-identity = "~/.config/chezmoi/age.key"
-recipient = "age16650awzwppw8s725pvj8k32nfccyvgssvw5qj2kq9a9tsyxuyspsy7npy5"
+identity = "~/.config/chezmoi/age-pq.key"
+recipient = {{ include (joinPath .chezmoi.sourceDir ".state-encryption-recipient") | quote }}
 
 [merge]
 command = "bash"
