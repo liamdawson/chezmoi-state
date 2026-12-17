@@ -45,6 +45,7 @@ trial_packages:
         bruno: "open source API client"
         lunatask: "personal task management"
         obsidian: "knowledge management"
+        suzuri: "writing environment built on Zed"
         swiftdialog: "CLI based GUI prompts"
         voiden: "open source, offline-only api client"
 
